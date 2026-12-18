@@ -1,0 +1,17 @@
+{
+  "name": "pro-linkedin-profile-portfolio-opt",
+  "displayName": "Optimizing LinkedIn Profiles and Developer/Creator Portfolios (Tối ưu hóa hồ sơ LinkedIn và Portfolio cho lập trình viên, nhà sáng tạo)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-linkedin-profile-portfolio-opt",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Optimizing LinkedIn Profiles and Developer/Creator Portfolios | Tối ưu hóa hồ sơ LinkedIn và Portfolio cho lập trình viên, nhà sáng tạo - Nâng cấp hồ sơ LinkedIn và portfolio cá nhân",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-linkedin-profile-portfolio-opt (Tối ưu hóa hồ sơ LinkedIn và Portfolio cho lập trình viên, nhà sáng tạo) to my current task",
+    "Validate inputs and checklist for pro-linkedin-profile-portfolio-opt"
+  ]
+}
